@@ -9,8 +9,6 @@
 | [fastapi-template](https://github.com/Yogksai/fastapi-template) | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) | Starter template for FastAPI services |
 | [spring_petproject](https://github.com/Yogksai/spring_petproject) | ![Spring](https://img.shields.io/badge/Spring-6DB33F?logo=spring&logoColor=white) | Spring Boot pet project |
 
-**Backend developer** — Go, Python, Java. Microservices, gRPC, PostgreSQL, Saga pattern, JWT / PASETO auth.
-
 <p align="center">
   <img src="https://skillicons.dev/icons?i=go,python,java,fastapi,spring,postgres,redis,docker,kubernetes,git,gitlab,linux&theme=dark&perline=12" />
 </p>
