@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00ADD8&center=true&vCenter=true&width=600&lines=Backend+Developer;Go+%7C+Python+%7C+Java;Microservices+%E2%80%A2+gRPC+%E2%80%A2+PostgreSQL;Always+building+something+new+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00ADD8&center=true&vCenter=true&width=600&lines=Backend+Developer;Go+%7C+Python+%7C+Java;Microservices+%E2%80%A2+gRPC+%E2%80%A2+PostgreSQL;Always+building+something+new" alt="Typing SVG" />
   </a>
 </p>
 
@@ -13,14 +13,14 @@
 
 ---
 
-### 🧑‍💻 About me
+### About me
 
-- 🔭 Building backend services and microservices
-- 🌱 Currently diving deeper into **Go**, distributed systems and the **Saga** pattern
-- 🧩 Interested in clean APIs, auth (JWT / PASETO), gRPC and containerized infra
-- ⚡ Fun fact: I write pet projects in three languages to see which one I like most
+- Building backend services and microservices
+- Currently diving deeper into **Go**, distributed systems and the **Saga** pattern
+- Interested in clean APIs, auth (JWT / PASETO), gRPC and containerized infra
+- Fun fact: I write pet projects in three languages to see which one I like most
 
-### 🛠 Tech stack
+### Tech stack
 
 <p align="center">
   <a href="https://skillicons.dev">
@@ -36,7 +36,7 @@
   </a>
 </p>
 
-### 📌 Projects
+### Projects
 
 | Project | Stack | About |
 |---|---|---|
@@ -47,7 +47,7 @@
 | [fastapi-template](https://github.com/Yogksai/fastapi-template) | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) | Starter template for FastAPI services |
 | [spring_petproject](https://github.com/Yogksai/spring_petproject) | ![Spring](https://img.shields.io/badge/Spring-6DB33F?logo=spring&logoColor=white) | Spring Boot pet project |
 
-### 📊 GitHub stats
+### GitHub stats
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Yogksai&theme=tokyonight" width="100%" />
@@ -62,7 +62,7 @@
   <img src="https://streak-stats.demolab.com?user=Yogksai&theme=tokyonight&hide_border=true" />
 </p>
 
-### 🐍 Contributions
+### Contributions
 
 <p align="center">
   <picture>
