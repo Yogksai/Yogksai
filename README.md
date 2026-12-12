@@ -4,7 +4,7 @@
 |---|---|---|
 | [meteo-interface](https://github.com/Yogksai/meteo-interface) | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Unity](https://img.shields.io/badge/Unity-000000?logo=unity&logoColor=white) | Ground station for a meteorological rocket: serial telemetry → UDP bridge, live charts, embedded Unity 3D model |
 | [gitDB](https://github.com/Yogksai/gitDB) | ![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white) | Go project |
-| [simplebank](https://github.com/Yogksai/go_petproject) | ![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white) | Go pet project |
+| [simplebank](https://github.com/Yogksai/go_petproject) | ![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white) ![Postgres](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) | Banking API on Gin + sqlc, PASETO auth, Docker |
 | [fastapi_lms](https://github.com/Yogksai/fastapi_lms) | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) | Learning management system on FastAPI |
 | [fastapi-template](https://github.com/Yogksai/fastapi-template) | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) | Starter template for FastAPI services |
 | [spring_petproject](https://github.com/Yogksai/spring_petproject) | ![Spring](https://img.shields.io/badge/Spring-6DB33F?logo=spring&logoColor=white) | Spring Boot pet project |
