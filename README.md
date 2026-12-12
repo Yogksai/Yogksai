@@ -2,6 +2,7 @@
 
 | Project | Stack | About |
 |---|---|---|
+| [meteo-interface](https://github.com/Yogksai/meteo-interface) | ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Qt](https://img.shields.io/badge/PyQt6-41CD52?logo=qt&logoColor=white) ![Unity](https://img.shields.io/badge/Unity-000000?logo=unity&logoColor=white) | Ground station for a meteorological rocket: serial telemetry → UDP bridge, live PyQt6 charts, embedded Unity 3D model |
 | [simplebank](https://gitlab.com/Yogksai/simplebank) | ![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white) ![Postgres](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) | Banking API on Gin + sqlc, PASETO auth, gRPC, Docker |
 | [gitDB](https://github.com/Yogksai/gitDB) | ![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white) | Go project |
 | [go_petproject](https://github.com/Yogksai/go_petproject) | ![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white) | Go pet project |
